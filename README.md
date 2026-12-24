@@ -1,5 +1,7 @@
 # Partuno - DigiKey & Mouser MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jpmarhefka-partuno-871f2cac/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jpmarhefka-partuno-871f2cac)
+
 <p align="center">
   <img src="docs/assets/partuno-logo.png" alt="Partuno logo" width="144">
 </p>
